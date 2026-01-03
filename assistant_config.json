@@ -1,0 +1,33 @@
+{
+    "assistant": {
+        "name": "Jarvis",
+        "wake_word": "jarvis",
+        "voice_gender": "male",
+        "speech_rate": 150
+    },
+    "location": {
+        "default_city": "Hyderabad",
+        "country_code": "IN"
+    },
+    "services": {
+        "weather_api_key": "your_openweathermap_api_key",
+        "email": {
+            "sender_email": "your_email@gmail.com",
+            "sender_password": "your_app_password",
+            "smtp_server": "smtp.gmail.com",
+            "smtp_port": 587
+        }
+    },
+    "responses": {
+        "greeting": "Hello! I'm {name}. How can I assist you today?",
+        "farewell": "Goodbye! Have a wonderful day!",
+        "unknown_command": "I'm not sure how to help with that. Try asking about weather, time, or emails.",
+        "common_phrases": {
+            "who are you": "I'm {name}, your personal voice assistant.",
+            "what can you do": "I can check weather, send emails, set reminders, tell time, and more!",
+            "how are you": "I'm functioning optimally, thank you for asking!",
+            "thank you": "You're welcome!",
+            "what's your name": "I'm {name}, at your service!"
+        }
+    }
+} 
